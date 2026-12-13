@@ -64,6 +64,7 @@
             <p>{{ currentProject.description }}</p>
 
             <a
+              v-if="currentProject.href"
               class="project-link"
               :href="currentProject.href"
               target="_blank"
@@ -109,9 +110,11 @@ import contactAnimation from '@/assets/animation/Contact.json'
 import summerAnimation from '@/assets/animation/Summer.json'
 import cardsAnimation from '@/assets/animation/Cards.json'
 import virtualRAnimation from '@/assets/animation/Backend.json'
+import treeAnimation from '@/assets/animation/Tree.json'
 import projetos from './arrayProjetos'
 
 const animacoes = {
+  tree: treeAnimation,
   contact: contactAnimation,
   summer: summerAnimation,
   cards: cardsAnimation,

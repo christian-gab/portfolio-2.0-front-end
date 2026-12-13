@@ -1,4 +1,18 @@
-const projetos = [
+export interface Projeto {
+  title: string
+  description: string
+  href?: string
+  animation: 'tree' | 'contact' | 'summer' | 'cards' | 'virtual-r'
+}
+
+const projetos: Projeto[] = [
+  {
+    title: 'iClean',
+    description:
+      'Plataforma de conscientização ambiental gamificada onde é possível registrar ações beneficentes ao meio ambiente e ganhar pontos, contando com integração de IA para validar a veracidade de cada ação por meio de foto comprobatória.',
+    href: 'https://i-clean-three.vercel.app/login',
+    animation: 'tree',
+  },
   {
     title: 'Gerenciador de contatos',
     description:
